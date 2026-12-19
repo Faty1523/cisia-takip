@@ -49,5 +49,4 @@ def check_seats():
         print("Şu an uygun CENT@UNI kontenjanı yok.")
 
 if __name__ == "__main__":
-    send_telegram("Test mesajı: Bot sorunsuz çalışıyor!")
     check_seats()
